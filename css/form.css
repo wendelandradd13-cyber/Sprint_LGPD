@@ -1,0 +1,146 @@
+.fordform {
+    display: block;
+    width: 300px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    height: 26px;
+    margin: 8px;
+    font-size: 13px;
+    padding: 5px;
+}
+
+#mensagem{
+    height: 100px;
+}
+
+#mensagem ::placeholder{
+    text-align: start;
+}
+
+select.fordform {
+    width: 310px;
+    height: 36px;
+    color: #807d7d;
+}
+
+input:focus-visible {
+    outline: none;
+}
+
+select:focus-visible {
+    outline: none;
+}
+
+main div {
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.forms {
+    display: block;
+    text-align: center;
+}
+
+h2 {
+    text-align: left;
+    font-weight: 800;
+}
+
+
+button {
+    width: 200px;
+    height: 40px;
+    margin-right: 8px;
+    float: right;
+}
+
+.titulo {
+    margin-left: 8px;
+}
+
+/* ==========================================
+   NOVOS ELEMENTOS CORRIGIDOS (JUNTA TUDO)
+   ========================================== */
+
+/* Texto de privacidade alinhado exatamente com o tamanho padrão dos inputs */
+.texto-privacidade {
+    width: 310px;
+    margin: 15px 8px; /* Mantemos o espaçamento do texto legal */
+    font-size: 12px;
+    color: #666666;
+    line-height: 1.4;
+    text-align: justify;
+    font-family: Arial, sans-serif;
+}
+
+/* Reduzimos o espaçamento para juntar mais com o texto legal */
+.linha-checkbox {
+    display: block; 
+    width: 310px;   
+    margin: 0px 8px;  /* Zeramos a margem vertical (era 10px) */
+    padding: 0px;    /* Zeramos o padding (era automático) */
+    text-align: left;
+}
+
+/* Espaçamento individual de cada checkbox bem reduzido */
+.checkbox-container {
+    width: 100%;       
+    margin-bottom: 2px; /* Reduzido drásticamente (era 12px) */
+    padding-top: 2px;  /* Ajuste fino */
+}
+
+/* Organiza o conteúdo interno do checkbox de forma mais densa */
+.checkbox-container label {
+    display: flex;
+    align-items: center; /* Centraliza o quadrado com a linha de texto */
+    gap: 6px;           /* Espaço reduzido entre quadrado e texto (era 8px) */
+    font-size: 12px;
+    color: #444444;
+    cursor: pointer;
+    line-height: 1.2;    /* Texto mais colado */
+    padding: 2px 0;     /* Padding vertical mínimo */
+}
+
+/* Ajuste do tamanho dos quadradinhos */
+.checkbox-container input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;          /* Remove margens padrão */
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.checkbox-container a {
+    color: #003399;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   A JUSTE DO BOTÃO ENVIAR (BEM COLADO)
+   ========================================= */
+
+button {
+    display: block;   
+    width: 310px;     
+    height: 40px;
+    margin: 0px 8px;  /* Zeramos a margem vertical superior (era 20px) */
+    padding: 0px;    /* Zeramos o padding */
+    cursor: pointer;
+    background-color: #003399;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Estilo para quando o botão estiver desativado/bloqueado */
+button:disabled {
+    background-color: #cccccc !important;
+    color: #666666 !important;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
